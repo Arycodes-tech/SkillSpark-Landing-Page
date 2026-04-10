@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkillSpark | Learn Web Development With Confidence</title>
+    <meta
+      name="description"
+      content="SkillSpark is a responsive landing page built with only HTML, CSS, and JavaScript."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-row">
+        <a class="brand" href="#top">SkillSpark</a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav">
+          <a href="#features">Features</a>
+          <a href="#process">How It Works</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact</a>
+          <a class="nav-cta" href="#join">Join Free</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Beginner-friendly tech learning platform</p>
+            <h1>Learn HTML, CSS, and JavaScript without feeling lost.</h1>
+            <p class="hero-text">
+              SkillSpark helps beginners build real web development skills with
+              simple lessons, practice projects, and a clear learning path that
+              works on every screen size.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#join">Start Learning</a>
+              <a class="button button-secondary" href="#features">See Features</a>
+            </div>
+
+           
+            <ul class="hero-list">
+              <li>Short lessons that explain ideas in plain language</li>
+              <li>Responsive projects that help you practice real skills</li>
+              <li>Supportive community help for questions and feedback</li>
+            </ul>
+          </div>
+
+          
+          <aside class="hero-visual reveal delay-1" aria-hidden="true">
+            <div class="visual-top">
+              <div class="window-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <p>Student dashboard</p>
+            </div>
+
+            <div class="visual-card">
+              <p class="visual-label">Weekly learning progress</p>
+              <h2>From beginner to builder</h2>
+
+              <div class="progress-stack">
+                <div>
+                  <div class="progress-meta">
+                    <span>HTML structure</span>
+                    <span>90%</span>
+                  </div>
+                  <div class="progress">
+                    <span style="width: 90%"></span>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="progress-meta">
+                    <span>CSS styling</span>
+                    <span>76%</span>
+                  </div>
+                  <div class="progress">
+                    <span style="width: 76%"></span>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="progress-meta">
+                    <span>JavaScript basics</span>
+                    <span>64%</span>
+                  </div>
+                  <div class="progress">
+                    <span style="width: 64%"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mini-grid">
+              <article class="mini-card">
+                <strong>24</strong>
+                <span>Hands-on lessons</span>
+              </article>
+              <article class="mini-card">
+                <strong>8</strong>
+                <span>Practice projects</span>
+              </article>
+              <article class="mini-card">
+                <strong>5k+</strong>
+                <span>Happy learners</span>
+              </article>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      
+      <section class="stats-strip">
+        <div class="container stats-grid">
+          <article class="stat-card reveal">
+            <strong>5,200+</strong>
+            <span>beginners learning every month</span>
+          </article>
+          <article class="stat-card reveal delay-1">
+            <strong>91%</strong>
+            <span>say the lessons feel easy to follow</span>
+          </article>
+          <article class="stat-card reveal delay-2">
+            <strong>8</strong>
+            <span>portfolio projects built step by step</span>
+          </article>
+          <article class="stat-card reveal delay-2">
+            <strong>24/7</strong>
+            <span>access on phone, tablet, or laptop</span>
+          </article>
+        </div>
+      </section>
+
+      
+      <section class="section section-soft" id="features">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Features</p>
+            <h2>Everything a new learner needs to get started well</h2>
+            <p>
+              This is a common landing page layout: a bold headline, feature
+              cards, social proof, testimonials, and one strong final call to
+              action.
+            </p>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card reveal">
+              <div class="feature-icon">01</div>
+              <h3>Clear lesson structure</h3>
+              <p>
+                Each topic is broken into small parts so beginners can learn one
+                idea at a time without feeling overwhelmed.
+              </p>
+            </article>
+
+            <article class="feature-card reveal delay-1">
+              <div class="feature-icon">02</div>
+              <h3>Project-based practice</h3>
+              <p>
+                Students do not only read. They build landing pages, forms,
+                cards, and layouts to practice what they just learned.
+              </p>
+            </article>
+
+            <article class="feature-card reveal delay-2">
+              <div class="feature-icon">03</div>
+              <h3>Friendly support</h3>
+              <p>
+                Questions are answered in simple language so learners can grow
+                with confidence and keep moving forward.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      
+      <section class="section" id="process">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">How It Works</p>
+            <h2>A simple path from watching tutorials to building your own pages</h2>
+          </div>
+
+          <div class="step-grid">
+            <article class="step-card reveal">
+              <span class="step-number">Step 1</span>
+              <h3>Learn the basics</h3>
+              <p>
+                Start with semantic HTML, then move to CSS styling and simple
+                JavaScript interactions.
+              </p>
+            </article>
+
+            <article class="step-card reveal delay-1">
+              <span class="step-number">Step 2</span>
+              <h3>Practice with projects</h3>
+              <p>
+                Build responsive sections so you understand containers, grids,
+                buttons, spacing, and media queries.
+              </p>
+            </article>
+
+            <article class="step-card reveal delay-2">
+              <span class="step-number">Step 3</span>
+              <h3>Launch with confidence</h3>
+              <p>
+                Finish with portfolio-ready projects you can share when applying
+                for internships or junior roles.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      
+      <section class="section section-soft" id="reviews">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Reviews</p>
+            <h2>What learners say after building their first projects</h2>
+          </div>
+
+          <div class="testimonial-grid">
+            <article class="testimonial-card reveal">
+              <p>
+                "I finally understood why HTML, CSS, and JavaScript work
+                together. The lessons felt simple, and the projects helped me
+                remember what I learned."
+              </p>
+              <strong>Amaka, beginner developer</strong>
+            </article>
+
+            <article class="testimonial-card reveal delay-1">
+              <p>
+                "The responsive design examples were my favorite part. I could
+                clearly see how one layout changes on desktop and mobile."
+              </p>
+              <strong>David, self-taught learner</strong>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      
+      <section class="section" id="contact">
+        <div class="container join-panel reveal" id="join">
+          <div class="join-copy">
+            <p class="eyebrow">Join The Waitlist</p>
+            <h2>Start learning web development one simple step at a time</h2>
+            <p>
+              Enter your email below. JavaScript will check the input and show a
+              message on the page without reloading it.
+            </p>
+          </div>
+
+          <div class="join-form-wrap">
+            <form class="join-form" id="signup-form" novalidate>
+              <label class="sr-only" for="email">Email address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email address"
+              />
+              <button class="button button-primary" type="submit">Join Free</button>
+            </form>
+
+           
+            <p class="form-message" id="form-message" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <p>
+          &copy; <span id="year"></span> SkillSpark. Built with only HTML, CSS,
+          and JavaScript.
+        </p>
+        <a href="#top">Back to top</a>
+      </div>
+    </footer>
+
+   
+    <script src="script.js"></script>
+  </body>
+</html>
